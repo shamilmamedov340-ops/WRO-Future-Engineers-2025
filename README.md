@@ -288,7 +288,7 @@ python3 src/lap_counter_color_sensor.py
 | Name | Role |
 |------|------|
 | **Shamil Mammadov** — [LinkedIn](https://www.linkedin.com/in/shamil-mammadov-419995326/) | **Software lead.** Wrote almost all of the code, set up the Raspberry Pi, integrated all modules into one program, and taught teammates how the software and connections work. Also helped build the robot and wired and tested sensors. |
-| **Hakim Musazada** - [LinkedIn](https://www.linkedin.com/in/hakim-musazada/)  | **Hardware & design.** Mechanical design, assembly and wiring of the robot. |
+| **Hakim Musazada** - [LinkedIn](https://www.linkedin.com/in/hakim-musazada/)  | **Electronics lead, Hardware and Design** Designed and built all of the electronics (power, motor driver, sensors, wiring), did most of the mechanical design and assembly, and worked with Shamil on the driving algorithm in the final weeks before the competition. |
 | **Chichak Abdullayeva** - [LinkedIn](https://www.linkedin.com/in/chichak-abdullayeva/) | **Software support.** Helped with the software and with testing. |
 
 Baku Engineering University — INHA University double degree program, Electrical & Electronics Engineering.
